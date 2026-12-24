@@ -1,0 +1,32 @@
+{
+  "name": "pi-deep-research",
+  "version": "0.1.0",
+  "description": "Deep research extension for the Pi coding agent: /deep-research <topic> searches 30+ sources and generates a self-contained HTML article",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "deep-research",
+    "research"
+  ],
+  "license": "Apache-2.0",
+  "pi": {
+    "extensions": [
+      "./deep-research/index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.11.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
